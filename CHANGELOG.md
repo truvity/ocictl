@@ -3,6 +3,10 @@
 Release notes for earlier versions are generated from commit history on the
 [GitHub releases page](https://github.com/truvity/ocictl/releases).
 
+## v0.13.4
+
+- Dependency updates.
+
 ## v0.13.3
 
 - Dependency updates.
